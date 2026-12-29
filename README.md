@@ -1,16 +1,34 @@
-## Hi there 👋
+# RVN.RAW
 
-<!--
-**irvnraw/irvnraw** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### `curious mind. unfinished work. endless possibilities.`
 
-Here are some ideas to get you started:
+Welcome to my corner of the internet.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I spend my time exploring technology, questioning how things work, experimenting with ideas and turning curiosity into things that actually exist.
+
+I don't follow one particular path. I move between code, systems, security, automation and whatever else catches my attention.
+
+### / INTERESTS
+
+- **Development** — Backend, systems and practical software.
+- **Security** — Understanding networks, vulnerabilities and digital infrastructure.
+- **Automation** — Making repetitive things smarter.
+- **Exploration** — AI, emerging technologies and unusual experiments.
+
+### / WHAT YOU'LL FIND HERE
+
+- Projects built from curiosity.
+- Experiments that may or may not work.
+- Technical discoveries and notes.
+- Open-source contributions.
+- Ideas turned into working prototypes.
+
+### / CURRENT STATUS
+
+Always learning. Always experimenting. Working on making ideas tangible.
+
+---
+
+`think → build → break → understand → rebuild`
+
+*No perfect roadmap. Just progress, one commit at a time.*
